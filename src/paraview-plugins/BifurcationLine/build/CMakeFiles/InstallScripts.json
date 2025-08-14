@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/max/Repos/Magnetic-Reconnection-Visualization/src/paraview-plugins/BifurcationLine/build/cmake_install.cmake",
+		"/home/max/Repos/Magnetic-Reconnection-Visualization/src/paraview-plugins/BifurcationLine/build/BifurcationLinePlugin/cmake_install.cmake",
+		"/home/max/Repos/Magnetic-Reconnection-Visualization/src/paraview-plugins/BifurcationLine/build/BifurcationLinePlugin/BifurcationLineModule/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

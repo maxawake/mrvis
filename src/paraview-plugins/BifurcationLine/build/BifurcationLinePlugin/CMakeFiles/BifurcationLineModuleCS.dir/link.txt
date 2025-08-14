@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../lib/libBifurcationLineModuleCS.a CMakeFiles/BifurcationLineModuleCS.dir/CMakeFiles/BifurcationLineModuleCS/vtkBifurcationLineClientServer.cxx.o CMakeFiles/BifurcationLineModuleCS.dir/CMakeFiles/BifurcationLineModuleCSInit.cxx.o
+/usr/bin/ranlib ../lib/libBifurcationLineModuleCS.a

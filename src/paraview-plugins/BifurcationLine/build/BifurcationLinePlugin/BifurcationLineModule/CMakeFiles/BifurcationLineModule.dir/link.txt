@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/paraview/plugins/BifurcationLine/libBifurcationLineModule.a CMakeFiles/BifurcationLineModule.dir/vtkBifurcationLine.cxx.o
+/usr/bin/ranlib ../../lib/paraview/plugins/BifurcationLine/libBifurcationLineModule.a

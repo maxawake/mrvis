@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<Plugins>
+  <Plugin name="BifurcationLine" auto_load="0" delayed_load="1">
+    <XML filename="BifurcationLine/BifurcationLine.xml"/>
+  </Plugin>
+</Plugins>

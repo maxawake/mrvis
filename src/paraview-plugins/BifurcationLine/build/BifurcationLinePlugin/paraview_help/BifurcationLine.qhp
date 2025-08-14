@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QtHelpProject version="1.0">
+  <namespace>BifurcationLine.org</namespace>
+  <virtualFolder>BifurcationLine</virtualFolder>
+  <filterSection>
+    <toc>
+  <section title="BifurcationLine" ref="filters.BifurcationLine.html">
+    <section title="MRVIS Bifurcation Line Filter" ref="filters.BifurcationLine.html" />
+  </section>
+</toc>
+    <keywords>
+      <!-- TODO: how to handle keywords? -->
+    </keywords>
+    <files>
+      <file>filters.BifurcationLine.html</file>
+
+    </files>
+  </filterSection>
+</QtHelpProject>

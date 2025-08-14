@@ -1,0 +1,1 @@
+/home/max/Repos/Magnetic-Reconnection-Visualization/src/paraview-plugins/BifurcationLine/BifurcationLinePlugin/BifurcationLine.xml
